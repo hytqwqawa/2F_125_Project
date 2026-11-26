@@ -1,6 +1,6 @@
 <launch>
     <node
-        pkg="my_control"
+        pkg="my_ackermann"
         type="formation_follow.py"
         name="formation_follow"
         output="screen">

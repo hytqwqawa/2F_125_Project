@@ -20,7 +20,7 @@
     <arg name="car4_target_y" default="0.0" />
     <arg name="car4_speed"    default="0.3" />
 
-    <node pkg="my_control"
+    <node pkg="my_ackermann"
           type="circumvent.py"
           name="circumvent"
           output="screen">

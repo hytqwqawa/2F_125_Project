@@ -4,7 +4,7 @@
 
 运行方法：
     python3 handover.py --check        # 不连接 ROS，仅检查默认任务的合成
-    rosrun my_control handover.py      # 实物运行，保持原有 ROS 话题
+    rosrun my_ackermann handover.py      # 实物运行，保持原有 ROS 话题
 
 摆放与计时：
     将动捕 marker 放在约 (-2.17, -1.64) m，车头朝向 40 deg。

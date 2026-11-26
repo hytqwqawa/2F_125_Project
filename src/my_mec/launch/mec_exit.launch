@@ -1,10 +1,10 @@
 <launch>
     <arg name="car_name" default="car6" />
 
-    <arg name="goal_x" default="3.5" />
-    <arg name="goal_y" default="-1.8" />
+    <arg name="goal_x" default="3.2" />
+    <arg name="goal_y" default="-1.5" />
 
-    <node pkg="my_control" type="mec_exit.py" name="mec_exit_$(arg car_name)" output="screen">
+    <node pkg="my_mec" type="mec_exit.py" name="mec_exit_$(arg car_name)" output="screen">
         <param name="pose_topic" value="/vrpn_client_node/$(arg car_name)/pose" />
         <param name="cmd_vel_topic" value="/$(arg car_name)/cmd_vel" />
         <param name="goal_x" value="$(arg goal_x)" />

@@ -5,7 +5,7 @@
     <arg name="target_y" default="-1.8" />
 
 
-    <node pkg="my_control" type="navigation_to_exit.py" name="nav_$(arg car_name)" output="screen">
+    <node pkg="my_ackermann" type="navigation_to_exit.py" name="nav_$(arg car_name)" output="screen">
         
         <param name="pose_topic" value="/vrpn_client_node/$(arg car_name)/pose" />
         <param name="cmd_topic"  value="/$(arg car_name)/cmd_vel" />
