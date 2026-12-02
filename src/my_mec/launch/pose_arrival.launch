@@ -1,0 +1,30 @@
+<launch>
+    <arg name="car_name" default="car6" />
+
+    <arg name="goal_x" default="-2.0" />
+    <arg name="goal_y" default="-1" />
+    <arg name="goal_yaw_deg" default="0.0" />
+
+    <node pkg="my_mec" type="fixed_pose_arrival.py" name="mec_exit_$(arg car_name)" output="screen">
+        <param name="pose_topic" value="/vrpn_client_node/$(arg car_name)/pose" />
+        <param name="cmd_vel_topic" value="/$(arg car_name)/cmd_vel" />
+
+        <param name="goal_x" value="$(arg goal_x)" />
+        <param name="goal_y" value="$(arg goal_y)" />
+        <param name="goal_yaw_deg" value="$(arg goal_yaw_deg)" />
+
+        <param name="pos_tolerance" value="0.05" />
+        <param name="yaw_tolerance" value="0.05" />
+
+        <param name="max_lin" value="0.40" />
+        <param name="max_lat" value="0.40" />
+        <param name="max_ang" value="0.35" />
+
+        <param name="kp_linear" value="0.8" />
+        <param name="kp_lateral" value="0.8" />
+        <param name="kp_yaw" value="1.2" />
+
+        <param name="hold_time" value="0.3" />
+        <param name="pose_timeout" value="0.5" />
+    </node>
+</launch>
